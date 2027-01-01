@@ -1,0 +1,12 @@
+{
+ "version": "0.6.0",
+ "packs": {},
+ "history": [
+  {
+   "version": "0.6.0",
+   "notes": [
+    "The game now updates itself when you open it."
+   ]
+  }
+ ]
+}
