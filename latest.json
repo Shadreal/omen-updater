@@ -1,14 +1,26 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "packs": {
   "0.6.0": {
-   "sha256": "a8ca37fcf40577f6c3ca67871840c15b39d945f4a1357ad6c2d2d3625ede3486",
-   "sig": "k74LY5M5ueIw2QOt/b5jPJ/kGJKPefoq81FBmCs95FbS2461OrAgvc/SDH/qMFxyWdPR7RGSzUY7FwtAnGyKVD9kK8GyuFmjyD/mnhJ64oIEGzrNTcFQcBY5FbOaRDRF+KvRcXHasKf7N946dIKoosxvOTlgVSSnPtHZ97Gf1CNwFCyW3HjjWe+985rAR9GGiVEN6DXn/BmJIO0zMmlDT9wGJSxYKyukRk5Dg3+j7FRNF7CVvjxIoUTXZv2afhDDIdvWqHIQDf2s9wlgB3qo3a8uZQ1XySrwFwPNPqIFnqzHSCyX+HU9vRCvpenJPeC9GoKS+MVBrLxVeneZBJzB9w==",
-   "size": 2368,
-   "file": "u-0.6.1-from-0.6.0.bin"
+   "sha256": "e777fbde5af2a6ef145a5d74551e7db7df3aa5af66938e3c67950bf029ee6539",
+   "sig": "ekWNrhcFvPPKQyqnBF3ca4MuqKsxR0XCvN5Rcf4c8caz9UrKaQM/9tE+ndQw6FSQdl1kRFCTyprIAZLWOmNiWfpg7PoGUDmsxC5dosj6bMucsAHAY99+SppF8mvMFEtHTIP4RacLm5QA6deKJfEtU3iQkwdN0F6TOQkv74OVOzArX+ncKwSxpv2sr84fbwNceK353GiWgeV2wrIjrdi2qqrz1g2IFYril17aDsjFnmGcWbxcfuJFgmwL+UaFAXcET43N8nzTgo7J+ZTi8c/LMp/Q1tP61fV9vKeYhV1MzqpACDGJA7fKuVvchN92eXoikww95rusTtAL3hLp3ukexA==",
+   "size": 44256,
+   "file": "u-0.6.2-from-0.6.0.bin"
+  },
+  "0.6.1": {
+   "sha256": "b04ee004b1a7ee621cccc261e7e7c75de4331d6ade2dc502b2dea2c138259271",
+   "sig": "p33G9AmO6jAm/KG10ecYUOf261h2wDbDv3LB5tkVexeSJh/LV3O6k6XAZtFHbWV4RcqvXLxsYx9N7ZAfFslRfItA1abSGXGeJUFCa6hwVgIslEd4oJdtVH6Ly6EvuQkxdDxVFaAyxTjhq8TfnNdSYQLyJHbKC8fd8AlslvNMY4F9VfreTcq4HKhATvrq+cA1oeRDctyyoKMMtQ5FMZL4yQhiLPTXgSFlTYRRIth86lYaIpogfx7lwkOGCjvVKehnYrsiT2fN06zI1eUaZzIS2rFeYKfFjMKAwMVX6Tg40Fo5VPJGISBu53r9maiMe1dFp2BrOOM/iFhlOoAhrN39oA==",
+   "size": 44256,
+   "file": "u-0.6.2-from-0.6.1.bin"
   }
  },
  "history": [
+  {
+   "version": "0.6.2",
+   "notes": [
+    "Opening the game is smoother. The update check now looks like the title screen loading."
+   ]
+  },
   {
    "version": "0.6.1",
    "notes": [
