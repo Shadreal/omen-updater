@@ -1,20 +1,45 @@
 {
- "version": "0.6.2",
+ "version": "0.6.4",
  "packs": {
   "0.6.0": {
-   "sha256": "e777fbde5af2a6ef145a5d74551e7db7df3aa5af66938e3c67950bf029ee6539",
-   "sig": "ekWNrhcFvPPKQyqnBF3ca4MuqKsxR0XCvN5Rcf4c8caz9UrKaQM/9tE+ndQw6FSQdl1kRFCTyprIAZLWOmNiWfpg7PoGUDmsxC5dosj6bMucsAHAY99+SppF8mvMFEtHTIP4RacLm5QA6deKJfEtU3iQkwdN0F6TOQkv74OVOzArX+ncKwSxpv2sr84fbwNceK353GiWgeV2wrIjrdi2qqrz1g2IFYril17aDsjFnmGcWbxcfuJFgmwL+UaFAXcET43N8nzTgo7J+ZTi8c/LMp/Q1tP61fV9vKeYhV1MzqpACDGJA7fKuVvchN92eXoikww95rusTtAL3hLp3ukexA==",
-   "size": 44256,
-   "file": "u-0.6.2-from-0.6.0.bin"
+   "sha256": "b4afe987b3fde3a15d3bf966da90d3a7dd47194f33ea06c847c981fb6042a57a",
+   "sig": "QaNkO2ixUwiLkQr7DsMkpe8WkPjr34+RQNSlASutNSe0UzqWZI9w8IjW8MNOgf65RlcCFoGOe37h2FnfMjo+1rKxtFwpq4fl8D9/FbHVDXcJ4K+8A7gFzsZRvHGnYna5frW72MWGAsPtK3Ycm+SQKngnLBjydwC6e6dQ/L/Hr2YAgWOq4bo84dxBpkTkS1pqqKTHhO9nLrn6Z3VkJWk8P9/eJbhcaonKcyVgwhUr+V+2S59R+4SftTv6IvDsEG+Hs/jmtqnWyYjOi5LFRRSKUc4B3M29b0Kndbsoy/PuLM9qh1De4MCXLbUoT+HXwkINL8InRJHgRpvwJrkPaNBFkQ==",
+   "size": 2461808,
+   "file": "u-0.6.4-from-0.6.0.bin"
   },
   "0.6.1": {
-   "sha256": "b04ee004b1a7ee621cccc261e7e7c75de4331d6ade2dc502b2dea2c138259271",
-   "sig": "p33G9AmO6jAm/KG10ecYUOf261h2wDbDv3LB5tkVexeSJh/LV3O6k6XAZtFHbWV4RcqvXLxsYx9N7ZAfFslRfItA1abSGXGeJUFCa6hwVgIslEd4oJdtVH6Ly6EvuQkxdDxVFaAyxTjhq8TfnNdSYQLyJHbKC8fd8AlslvNMY4F9VfreTcq4HKhATvrq+cA1oeRDctyyoKMMtQ5FMZL4yQhiLPTXgSFlTYRRIth86lYaIpogfx7lwkOGCjvVKehnYrsiT2fN06zI1eUaZzIS2rFeYKfFjMKAwMVX6Tg40Fo5VPJGISBu53r9maiMe1dFp2BrOOM/iFhlOoAhrN39oA==",
-   "size": 44256,
-   "file": "u-0.6.2-from-0.6.1.bin"
+   "sha256": "d7e6163e66ec6a106d5b5247a44e2ca9ccd8324154715b797f1c63d202006d9d",
+   "sig": "lOYVq9glUNgJyZ7CX+gw8eIEZNKT9cNtuD4xLJXPf9GYfS4JT5mdUBqZJ2ikWbCqB46Xf84MyjwrIhsHzb3vuFNpxMjydrRZ5LDgCvf6O++csX7hdnatQecBX94knwkU3y5aRFjZd2hzLVccXH1J07tVMNp8fDyuNQOcQbH7xqejwUZ72E34xi4rInB1asEdJ7wZzLH03Ltv2VPSOxHXTgLjw20PmQMALO3EnnCIIxxGMIES6U31J1ai3UGhcmUCnCqBrdv2TGcDj5jksh/XcI7FObfF6rPC3RCkU54x6WfAoW5B7FUN84aW869cedn9PU3UxF6+t4JgEzWjOxWG1g==",
+   "size": 2461808,
+   "file": "u-0.6.4-from-0.6.1.bin"
+  },
+  "0.6.2": {
+   "sha256": "75875ac24d331c7925ae099fc0e0f181a8f40e819ee7f841240409d26f9eabd2",
+   "sig": "aGLS/cxqLTsPUW/fc2NE2wGWmuRV4XMOncgRPJaf/9C++/HKSLOc/XXBIFL1k1Jl8neUOlIOPWDY1fToDroivOM+bWYRDytVbTKudgSjhCxOrRro/ig5uB0Ra/lkNHR5HW8jyKRBYN0NClQWnFbqnI1xYpm2Ns/bfYVUiPvZ6+bBCIgW5qhijr3K8my7GI3NyprU4EWtZZhDPSAqEY6UaUepJwKB+kEYD7oYI79o0VEWVe9lkOFbsPjP3BembvtqkAVqHuYbUYqGGMfifWa1bSGXqcqwITJ7yEIQ/QxOrP/t7mVFxK0m6g+adfsoXewpdvZQuv5B9WFSgDiPOLNicg==",
+   "size": 2420016,
+   "file": "u-0.6.4-from-0.6.2.bin"
+  },
+  "0.6.3": {
+   "sha256": "e56043baeb0334349df78c8ced0d96434678638f06389a027b03a72812da56b6",
+   "sig": "S/7XfYaMy4a8+HyUcCC24lZOxSV35wyluGD71iJrFIZ1HTATJVmshBf5iHPzHl7C6mu5OiUt+swdKhYMXtTf2IIex9xiW86miMEHLggPZK4BTU1rTA77dE71Fj+WmZvFhrHWXcwu+CwvHTbjxtVOuoAtlUse1L58b8peTwgEolEPNdbOqTT9a8vIN1SSC+wZXR3Fccc2C0g+yO/JfUzErVs8mOyIqlBHhAeEooEFmDyvcPX3RLEOU30y20JsYbV2YtA/D6qEEiYshY76N5H50QZjn3cZ692q6FgiWzc9AUWcXgA2JJJXURuU7h53lY8A+rwpunBzNtYyrIktgGRgWA==",
+   "size": 240496,
+   "file": "u-0.6.4-from-0.6.3.bin"
   }
  },
  "history": [
+  {
+   "version": "0.6.4",
+   "notes": [
+    "Scrolling is smooth everywhere. Lists follow your finger and glide to a stop.",
+    "Touch a moving list to stop it."
+   ]
+  },
+  {
+   "version": "0.6.3",
+   "notes": [
+    "With a new APK, the castle shows from the first moment instead of the engine's logo."
+   ]
+  },
   {
    "version": "0.6.2",
    "notes": [
